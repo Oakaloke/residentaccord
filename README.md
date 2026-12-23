@@ -2,7 +2,7 @@
 
 Independent property technology portfolio and fictional resident dashboard concept. Plain static HTML and CSS, hosted on GitHub Pages from the `main` branch root.
 
-## For AI agents updating this site
+## Site maintenance
 
 - Edit `index.html` and `style.css` directly. No build step, no framework.
 - Commit to `main`; GitHub Pages publishes automatically within a minute or two.
